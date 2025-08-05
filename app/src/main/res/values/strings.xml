@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Flixo</string>
+    <string name="foryou">for you</string>
+    <string name="toptitle">Your Gateway to Movies!</string>
+    <string name="subtitle">Discover trending films, top-rated picks, and hidden gems – all in one sleek app. Flixo brings the cinema to your pocket</string>
+    <string name="noInternet">No Internet Connection</string>
+    <string name="tryagain">Check connection and try again</string>
+    <string name="try_again_btn">Try Again</string>
+    <string name="read_more">Read More</string>
+    <string name="read_less">Read Less</string>
+
+
+        <string name="film_title">Fight Club</string>
+        <string name="film_date">(2021)</string>
+
+        <string name="genre_action">Action</string>
+        <string name="genre_thriller">Thriller</string>
+        <string name="language_en">EN</string>
+        <string name="rating_pg">A</string>
+
+        <string name="about_the_movie">About the movie</string>
+        <string name="film_description">A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground "fightA ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground "fightA ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground "fightA ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground "fightA ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground "fight
+        </string>
+    <string name="movie_cast">Movie Cast</string>
+    <string name="movie_crew">Movie Crew</string>
+    <string name="movie_recommended">Recommended Movies</string>
+    <string name="movie_reviews">Reviews</string>
+    <string name="null_data">No Data Found</string>
+    <string name="unknown_error">Unknow Error occured</string>
+
+</resources>

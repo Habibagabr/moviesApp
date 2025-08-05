@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="film_card_round">24dp</dimen>
+    <dimen name="cardspaceby">5dp</dimen>
+    <dimen name="mainscreenpadding">10dp</dimen>
+    <dimen name="verticalArrangmetLC">12dp</dimen>
+    <dimen name="screenpadding">8dp</dimen>
+    <dimen name="subtitlesize">14sp</dimen>
+    <dimen name="horizontalheaderpadding">50dp</dimen>
+    <dimen name="verticalheaderpadding">30dp</dimen>
+    <dimen name="foryou_size">26dp</dimen>
+    <dimen name="foryoupadding">12dp</dimen>
+    <dimen name="toppaddingmain">40dp</dimen>
+    <dimen name="back_btn_size">32dp</dimen>
+    <dimen name="btn_alpha">0.6f</dimen>
+    <dimen name="btn_padding">16dp</dimen>
+    <dimen name="movie_photo_height">300dp</dimen>
+
+
+        <dimen name="startpaddingmain">16dp</dimen>
+        <dimen name="vertical_spacedby_padding">12dp</dimen>
+
+        <dimen name="sub_details_hort_space">8dp</dimen>
+        <dimen name="subdetailstop_padding">8dp</dimen>
+        <dimen name="subdetails_padding">8dp</dimen>
+        <dimen name="FilmSubDetail_round">12dp</dimen>
+
+        <dimen name="horizontal_raterow_padding">6dp</dimen>
+
+        <dimen name="spacer_height">1dp</dimen>
+    <dimen name="card_Size">150dp</dimen>
+    <dimen name="card_item_image_height">150dp</dimen>
+    <dimen name="item_card_horiozontalspacing">25dp</dimen>
+
+
+</resources>
